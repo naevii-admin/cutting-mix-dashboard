@@ -50,5 +50,12 @@
   {"d":"11-27","ped":2,"rec":196.5,"cogs":114.1,"ads":22.6,"lucro":59.8,"margem":30.4,"cpa":11.3,"org":false},
   {"d":"11-28","ped":1,"rec":141.65,"cogs":45.0,"ads":15.68,"lucro":80.97,"margem":57.2,"cpa":15.68,"org":false},
   {"d":"11-29","ped":0,"rec":0,"cogs":0,"ads":26.77,"lucro":-26.77,"margem":0,"cpa":0,"org":false},
-  {"d":"11-30","ped":0,"rec":0,"cogs":0,"ads":9.07,"lucro":-9.07,"margem":0,"cpa":0,"org":false}
+  {"d":"11-30","ped":0,"rec":0,"cogs":0,"ads":9.07,"lucro":-9.07,"margem":0,"cpa":0,"org":false},
+  {"d":"12-01","ped":0,"rec":0,"cogs":0,"ads":0,"lucro":0,"margem":0,"cpa":0,"org":false},
+  {"d":"12-02","ped":1,"rec":126.24,"cogs":32.41,"ads":0,"lucro":93.83,"margem":74.3,"cpa":0,"org":false},
+  {"d":"12-03","ped":0,"rec":0,"cogs":0,"ads":0,"lucro":0,"margem":0,"cpa":0,"org":false},
+  {"d":"12-04","ped":2,"rec":188.19,"cogs":98.8,"ads":61.72,"lucro":27.67,"margem":14.7,"cpa":30.86,"org":false},
+  {"d":"12-05","ped":2,"rec":199.0,"cogs":97.07,"ads":69.7,"lucro":32.23,"margem":16.2,"cpa":34.85,"org":false},
+  {"d":"12-06","ped":2,"rec":188.46,"cogs":78.26,"ads":95.17,"lucro":15.03,"margem":8.0,"cpa":47.59,"org":false},
+  {"d":"12-07","ped":1,"rec":107.69,"cogs":45.0,"ads":52.89,"lucro":9.8,"margem":9.1,"cpa":52.89,"org":false}
 ]
